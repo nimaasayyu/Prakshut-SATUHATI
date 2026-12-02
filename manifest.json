@@ -1,0 +1,16 @@
+{
+  "name": "Plotting Koordinat ke Grid",
+  "short_name": "Plot Grid",
+  "description": "Plot koordinat ke grid, langsung di browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9ebee",
+  "theme_color": "#0b5cab",
+  "lang": "id",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
